@@ -1,0 +1,139 @@
+{
+  "meta_info": {
+    "project_name": "CMO Assist - Strategic Core Knowledge",
+    "version": "2.1.0",
+    "description": "Base de conhecimento estruturada unindo Design Estratégico, Funil de Vendas (AIDA) e Diagnóstico de Negócio (SWOT).",
+    "author": "CMO Assist Agent",
+    "last_update": "2025-10-27",
+    "sources_integrated": [
+      "Moz SEO Guide",
+      "Mailchimp Email Field Guide",
+      "Meta Blueprint Ads",
+      "HubSpot Digital Marketing",
+      "Internal Brandbook & Persona Templates"
+    ]
+  },
+  "modules": {
+    "sales_funnel_aida": {
+      "concept": "AIDA (Atenção, Interesse, Desejo, Ação) aplicado à Experiência do Usuário (UX) e Conversão.",
+      "stages": [
+        {
+          "phase": "Atenção (Awareness)",
+          "goal": "Interromper o padrão de rolagem e capturar o olhar.",
+          "design_role": {
+            "visual": "Alto contraste, tipografia bold, quebra de grid (Pattern Interrupt).",
+            "ux": "Tempo de carregamento (LCP) abaixo de 2.5s para evitar abandono imediato."
+          },
+          "channels_tactics": [
+            "SEO: Palavras-chave de cauda longa (Dúvidas de Topo de Funil).",
+            "Meta Ads: Criativos visuais (Vídeos curtos/Reels) com ganchos nos primeiros 3s.",
+            "Brandbook: Uso consistente da paleta de cores para reconhecimento imediato."
+          ],
+          "kpis": ["Impressões", "CTR (Click Through Rate)", "Novos Visitantes"]
+        },
+        {
+          "phase": "Interesse (Interest)",
+          "goal": "Reter o usuário e fazê-lo consumir a informação.",
+          "design_role": {
+            "visual": "Hierarquia visual clara, uso de bullet points, infográficos e scrollytelling.",
+            "ux": "Arquitetura da informação fluida, micro-interações ao passar o mouse."
+          },
+          "channels_tactics": [
+            "Conteúdo: Blog posts educativos (HubSpot methodology).",
+            "Email: Fluxo de boas-vindas apresentando a 'História da Marca'.",
+            "Social: Carrosséis 'Como fazer' ou 'Curiosidades'."
+          ],
+          "kpis": ["Tempo na Página", "Profundidade de Scroll", "Taxa de Abertura de Email"]
+        },
+        {
+          "phase": "Desejo (Desire)",
+          "goal": "Transformar curiosidade em necessidade emocional/lógica.",
+          "design_role": {
+            "visual": "Prova social visual (fotos de clientes), selos de garantia, vídeos de 'Antes e Depois'.",
+            "ux": "Design emocional, eliminação de dúvidas (FAQ interativo)."
+          },
+          "channels_tactics": [
+            "Landing Page: Seção de benefícios focada na dor da Persona.",
+            "Remarketing: Anúncios mostrando resultados específicos.",
+            "Email: Casos de sucesso e storytelling de transformação."
+          ],
+          "kpis": ["Adições ao Carrinho", "Downloads de Materiais Ricos", "Engajamento em Comentários"]
+        },
+        {
+          "phase": "Ação (Action)",
+          "goal": "Remover fricção para a conversão final.",
+          "design_role": {
+            "visual": "Botões (CTAs) com cor de destaque (círculo cromático oposto), isolamento visual.",
+            "ux": "Formulários curtos, Checkout em one-page, feedback tátil ao clicar."
+          },
+          "channels_tactics": [
+            "CRO: Testes A/B na cor e texto do botão.",
+            "Oferta: Escassez visual (Timer) ou Bônus exclusivo.",
+            "Comercial: Link direto para WhatsApp ou Checkout."
+          ],
+          "kpis": ["Taxa de Conversão", "CAC (Custo por Aquisição)", "ROI"]
+        }
+      ]
+    },
+    "strategic_diagnosis_swot": {
+      "concept": "Análise SWOT cruzada com Design System para identificar oportunidades de mercado.",
+      "matrix": {
+        "internal_factors": {
+          "strengths": {
+            "definition": "O que a empresa faz melhor que ninguém.",
+            "audit_method": "Brand Audit (Template PDF): A marca é visualmente consistente? O site é rápido?",
+            "example_metrics": "Alto tráfego orgânico, LTV alto, Identidade visual forte."
+          },
+          "weaknesses": {
+            "definition": "Gargalos internos que impedem o crescimento.",
+            "audit_method": "Análise técnica de SEO (Ahrefs/Moz): Links quebrados, site lento, falta de conteúdo.",
+            "example_metrics": "Alta taxa de rejeição, baixa conversão, falta de processos."
+          }
+        },
+        "external_factors": {
+          "opportunities": {
+            "definition": "Brechas no mercado não exploradas.",
+            "audit_method": "Competitor Benchmark (Template PDF): Onde o concorrente é fraco? Palavras-chave que eles ignoram.",
+            "example_metrics": "Tendências de busca (Google Trends), novos canais (TikTok B2B)."
+          },
+          "threats": {
+            "definition": "Riscos externos incontroláveis.",
+            "audit_method": "Análise Macro: Mudanças nas políticas de privacidade (iOS14), novos entrantes gigantes.",
+            "example_metrics": "Aumento do CPC (Custo por Clique), saturação do canal."
+          }
+        }
+      },
+      "excellence_method_tows": {
+        "description": "Método de Excelência: Cruzar os dados para gerar Planos de Ação.",
+        "strategies": [
+          {
+            "type": "SO (Forças + Oportunidades)",
+            "action": "Ataque: Usar a autoridade da marca (Força) para lançar um produto em um nicho novo (Oportunidade)."
+          },
+          {
+            "type": "WT (Fraquezas + Ameaças)",
+            "action": "Defesa: Melhorar a velocidade do site (Fraqueza) para não perder tráfego com a atualização do Google (Ameaça)."
+          }
+        ]
+      }
+    },
+    "templates_data_structure": {
+      "persona_model": {
+        "fields": [
+          "name",
+          "role",
+          "pain_points (O que tira o sono?)",
+          "gains (O que é sucesso?)",
+          "objections (Por que não compraria?)",
+          "preferred_channels",
+          "vocabulary (Palavras-chave que usa)"
+        ]
+      },
+      "brand_audit_checklist": {
+        "visual_identity": ["Logo_Scalability", "Color_Consistency", "Typography_Hierarchy"],
+        "digital_presence": ["Website_Speed", "Mobile_Responsiveness", "SEO_Meta_Tags"],
+        "content_strategy": ["Tone_of_Voice", "Content_Frequency", "Value_Proposition_Clarity"]
+      }
+    }
+  }
+}
